@@ -1,0 +1,192 @@
+/* Lifeline — accessibility-first styling.
+   Priorities: large text, high contrast, big tap targets, minimal reading. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f7f9fb;
+  --text: #1a2b3c;
+  --primary: #0b7a4b;      /* calm green — health, safety */
+  --primary-dark: #085c39;
+  --listening: #c0392b;    /* red while recording */
+  --card-bg: #ffffff;
+  --border: #d5dde5;
+  --warning-bg: #fff3cd;
+  --warning-text: #7a5c00;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 480px;
+  padding: 20px 16px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ---------- Header ---------- */
+
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.8rem;
+  color: var(--primary-dark);
+}
+
+.lang-toggle {
+  display: flex;
+  border: 2px solid var(--primary);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.lang-btn {
+  font-size: 1.1rem;
+  padding: 10px 18px;
+  min-height: 48px;          /* large tap target */
+  border: none;
+  background: var(--card-bg);
+  color: var(--primary-dark);
+  cursor: pointer;
+}
+
+.lang-btn.active {
+  background: var(--primary);
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* ---------- Status + warning ---------- */
+
+.status {
+  font-size: 1.3rem;
+  text-align: center;
+  min-height: 1.6em;
+  font-weight: 600;
+}
+
+.warning {
+  width: 100%;
+  background: var(--warning-bg);
+  color: var(--warning-text);
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+/* ---------- Microphone button ---------- */
+
+.mic-btn {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-size: 4rem;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  transition: transform 0.1s ease, background 0.2s ease;
+}
+
+.mic-btn:active {
+  transform: scale(0.95);
+}
+
+.mic-btn.listening {
+  background: var(--listening);
+  animation: pulse 1.2s infinite;
+}
+
+.mic-btn:disabled {
+  background: #9aa5af;
+  cursor: not-allowed;
+  animation: none;
+}
+
+@keyframes pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(192, 57, 43, 0.5); }
+  70%  { box-shadow: 0 0 0 24px rgba(192, 57, 43, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(192, 57, 43, 0); }
+}
+
+/* ---------- Transcript and response cards ---------- */
+
+.card {
+  width: 100%;
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.card.response {
+  border-color: var(--primary);
+}
+
+.card-label {
+  font-size: 1rem;
+  color: #5a6b7c;
+  margin-bottom: 6px;
+}
+
+.card-text {
+  font-size: 1.4rem;   /* large text for low-vision / low-literacy users */
+  line-height: 1.5;
+}
+
+.replay-btn {
+  margin-top: 14px;
+  font-size: 1.2rem;
+  min-height: 52px;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+}
+
+.replay-btn:active {
+  background: var(--primary-dark);
+}
+
+/* ---------- Disclaimer ---------- */
+
+.disclaimer {
+  width: 100%;
+  margin-top: auto;
+  background: #eef2f6;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: center;
+  color: #3d4f61;
+}
+
+.hidden {
+  display: none;
+}

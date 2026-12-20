@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lifeline — Voice Health Helper</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="app">
+
+    <!-- Header: name + language toggle -->
+    <header class="header">
+      <h1 class="logo">❤️ Lifeline</h1>
+      <div class="lang-toggle" role="group" aria-label="Choose language">
+        <button id="lang-en" class="lang-btn active" type="button">English</button>
+        <button id="lang-hi" class="lang-btn" type="button">हिंदी</button>
+      </div>
+    </header>
+
+    <!-- Warning shown only if the browser does not support speech -->
+    <div id="browser-warning" class="warning hidden">
+      ⚠️ Voice does not work in this browser. Please open this page in
+      <strong>Google Chrome</strong>.
+    </div>
+
+    <!-- Status line: tells the user what is happening right now -->
+    <p id="status" class="status">Press the button and speak</p>
+
+    <!-- The one big microphone button -->
+    <button id="mic-btn" class="mic-btn" type="button" aria-label="Press to speak">
+      <span id="mic-icon" class="mic-icon">🎤</span>
+    </button>
+
+    <!-- What the user said (transparency and trust) -->
+    <section id="transcript-box" class="card hidden" aria-live="polite">
+      <p class="card-label" id="you-said-label">You said:</p>
+      <p id="transcript" class="card-text"></p>
+    </section>
+
+    <!-- The AI's answer, also spoken aloud automatically -->
+    <section id="response-box" class="card response hidden" aria-live="polite">
+      <p class="card-label" id="lifeline-says-label">Lifeline says:</p>
+      <p id="response" class="card-text"></p>
+      <button id="replay-btn" class="replay-btn" type="button">🔊 <span id="replay-label">Play again</span></button>
+    </section>
+
+    <!-- Permanent safety disclaimer -->
+    <footer class="disclaimer">
+      <p id="disclaimer-text">
+        Lifeline gives general guidance only. Always see a doctor for real
+        medical care. In an emergency, call your local emergency number
+        immediately.
+      </p>
+    </footer>
+
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

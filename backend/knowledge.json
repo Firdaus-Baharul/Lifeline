@@ -1,0 +1,80 @@
+{
+  "_comment": "Hand-written, human-verified triage knowledge base. This is intentionally NOT RAG — the whole file fits in the LLM prompt. RAG is a planned future upgrade when this grows beyond ~50 entries.",
+  "entries": [
+    {
+      "symptom": "Fever (mild, below 102°F / 38.9°C)",
+      "guidance": "Rest, drink plenty of water, and take paracetamol if needed. See a doctor if the fever lasts more than 3 days, goes above 102°F, or comes with a rash, stiff neck, or confusion.",
+      "urgency": "low"
+    },
+    {
+      "symptom": "High fever (above 102°F / 38.9°C) or fever in a baby under 6 months",
+      "guidance": "See a doctor or visit the nearest clinic today. High fever, or any fever in a small baby, needs to be checked by a doctor.",
+      "urgency": "high"
+    },
+    {
+      "symptom": "Mild cough or seasonal cold",
+      "guidance": "Rest, drink warm fluids like water or tea, and gargle with warm salt water. It usually gets better in about a week. See a doctor if it lasts more than 2 weeks, or if there is blood in the cough or trouble breathing.",
+      "urgency": "low"
+    },
+    {
+      "symptom": "Headache (common, mild)",
+      "guidance": "Rest in a quiet place, drink water, and eat on time. See a doctor if the headache is the worst you have ever had, is sudden and severe, or comes with vomiting, fever, or blurred vision.",
+      "urgency": "low"
+    },
+    {
+      "symptom": "Minor cut or scrape",
+      "guidance": "Wash the wound with clean water and soap, press with a clean cloth to stop bleeding, and cover with a clean bandage. See a doctor if the cut is deep, will not stop bleeding, or becomes red, swollen, or full of pus.",
+      "urgency": "low"
+    },
+    {
+      "symptom": "Heavy bleeding that does not stop",
+      "guidance": "Press firmly on the wound with a clean cloth and go to the nearest clinic or hospital immediately. Do not wait.",
+      "urgency": "high"
+    },
+    {
+      "symptom": "Upset stomach, loose motions, or vomiting",
+      "guidance": "Drink ORS (oral rehydration solution) or clean water with a little sugar and salt after each loose motion. Eat light food like rice or bananas. See a doctor if it lasts more than 2 days, there is blood, or the person cannot keep any water down.",
+      "urgency": "medium"
+    },
+    {
+      "symptom": "Signs of dehydration (very thirsty, dry mouth, little or dark urine, dizziness, weakness)",
+      "guidance": "Drink ORS or clean water with a little sugar and salt right away, in small sips. If the person is confused, very weak, or cannot drink, go to the nearest clinic immediately.",
+      "urgency": "medium"
+    },
+    {
+      "symptom": "Chest pain or pressure, especially with sweating, breathlessness, or pain spreading to the arm or jaw",
+      "guidance": "This can be serious. Go to the nearest hospital or call your local emergency number immediately. Do not wait to see if it passes.",
+      "urgency": "high"
+    },
+    {
+      "symptom": "Difficulty breathing or shortness of breath at rest",
+      "guidance": "This is serious. Go to the nearest hospital or call your local emergency number immediately. Sit upright and stay calm while getting help.",
+      "urgency": "high"
+    },
+    {
+      "symptom": "Minor burn (small area, skin red but not broken)",
+      "guidance": "Hold the burn under cool running water for 10 to 20 minutes. Do not apply ice, butter, oil, or toothpaste. Cover loosely with a clean cloth. See a doctor if the burn is large, blisters badly, or is on the face, hands, or joints.",
+      "urgency": "low"
+    },
+    {
+      "symptom": "Body aches or mild muscle pain",
+      "guidance": "Rest, drink water, and use a warm compress on the sore area. Paracetamol can help if needed. See a doctor if the pain is severe, lasts more than a week, or comes with high fever or weakness.",
+      "urgency": "low"
+    },
+    {
+      "symptom": "Dizziness or feeling faint",
+      "guidance": "Sit or lie down right away, drink water, and eat something if you have not eaten. See a doctor if dizziness keeps coming back, or immediately if it comes with chest pain, trouble speaking, or weakness on one side of the body.",
+      "urgency": "medium"
+    },
+    {
+      "symptom": "Sudden weakness on one side of the body, trouble speaking, or a drooping face",
+      "guidance": "These can be signs of a stroke. Go to the nearest hospital or call your local emergency number immediately. Every minute matters.",
+      "urgency": "high"
+    },
+    {
+      "symptom": "Snake bite or animal bite",
+      "guidance": "Keep the person calm and still, keep the bitten area below heart level, and go to the nearest hospital immediately. Do not cut the wound, suck the venom, or tie a tight band.",
+      "urgency": "high"
+    }
+  ]
+}
